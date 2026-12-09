@@ -28,11 +28,12 @@ claude plugin install wcom@wright-commerce
 
 Then start a new Claude Code session.
 
-**Installed it before 9 Dec as `job-board`?** Remove that first:
+**Installed the earlier `job-board` version?** Paste these three lines instead, then start a new session:
 
 ```
 claude plugin uninstall job-board@wright-commerce
 claude plugin marketplace update wright-commerce
+claude plugin install wcom@wright-commerce
 ```
 
 ## Use
