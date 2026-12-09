@@ -23,10 +23,17 @@ Paste these two lines in Terminal:
 
 ```
 claude plugin marketplace add wright-commerce/job-board-skill
-claude plugin install job-board@wright-commerce
+claude plugin install wcom@wright-commerce
 ```
 
 Then start a new Claude Code session.
+
+**Installed it before 9 Dec as `job-board`?** Remove that first:
+
+```
+claude plugin uninstall job-board@wright-commerce
+claude plugin marketplace update wright-commerce
+```
 
 ## Use
 
@@ -52,10 +59,10 @@ From then on, Claude Code gets the newest version each time it starts.
 
 ```
 claude plugin marketplace update wright-commerce
-claude plugin update job-board@wright-commerce
+claude plugin update wcom@wright-commerce
 ```
 
 ## What's inside
 
-- `plugins/job-board/skills/wcom/SKILL.md`: the steps Claude follows.
+- `plugins/wcom/skills/wcom/SKILL.md`: the steps Claude follows.
 - The board's own rules come from the board itself, through `get_guide`, so they stay current.

@@ -7,9 +7,9 @@
   },
   "plugins": [
     {
-      "name": "job-board",
-      "description": "Put the work you have done on the Wright Commerce job board: tasks, steps, work logs and files.",
-      "source": "./plugins/job-board",
+      "name": "wcom",
+      "description": "Put the work you have done on the Wright Commerce job board with /wcom: tasks, steps, work logs and files.",
+      "source": "./plugins/wcom",
       "category": "productivity"
     }
   ]
