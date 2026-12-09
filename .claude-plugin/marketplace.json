@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wright-commerce",
+  "description": "Wright Commerce tools for Claude Code.",
+  "owner": {
+    "name": "Wright Commerce"
+  },
+  "plugins": [
+    {
+      "name": "job-board",
+      "description": "Put the work you have done on the Wright Commerce job board: tasks, steps, work logs and files.",
+      "source": "./plugins/job-board",
+      "category": "productivity"
+    }
+  ]
+}
