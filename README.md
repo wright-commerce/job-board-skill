@@ -30,13 +30,25 @@ Then start a new Claude Code session.
 
 ## Use
 
-- Type `/job-board:update-board`, or just say "update the board with what we did".
+- Type `/wcom` in any Claude Code session, or just say "update the board with what we did".
 - You can add a note after the command:
-  `/job-board:update-board finished the captions for video 2`
+  `/wcom finished the captions for video 2`
 - Claude shows the plan: which task, which steps, the work log, the files and any move. Say yes to post it, or tell it what to change.
 - Best used at the end of a piece of work, in the same session, so Claude has everything it needs.
 
-## Update
+## Updates
+
+The skill is updated here, on GitHub. Each change we save here is a new version.
+
+**Turn on automatic updates (once):**
+
+1. In Claude Code, type `/plugin`.
+2. Open **Marketplaces** and choose **wright-commerce**.
+3. Choose **Turn on auto-update**.
+
+From then on, Claude Code gets the newest version each time it starts.
+
+**Or update by hand** (paste both in Terminal):
 
 ```
 claude plugin marketplace update wright-commerce
@@ -45,5 +57,5 @@ claude plugin update job-board@wright-commerce
 
 ## What's inside
 
-- `plugins/job-board/skills/update-board/SKILL.md`: the steps Claude follows.
+- `plugins/job-board/skills/wcom/SKILL.md`: the steps Claude follows.
 - The board's own rules come from the board itself, through `get_guide`, so they stay current.

@@ -1,5 +1,5 @@
 ---
-name: update-board
+name: wcom
 description: Put the work you have done on the Wright Commerce job board. Finds the right task or makes one, adds and ticks its steps, writes a work log with every item touched, attaches the outputs, and moves the task on. Use when someone says "update the board", "log this on the board", "put what I did on the board", or when a piece of work is finished.
 argument-hint: "[optional: what you did, or the task it belongs to]"
 ---
@@ -9,6 +9,8 @@ argument-hint: "[optional: what you did, or the task it belongs to]"
 What the person typed after the command, if anything: $ARGUMENTS
 
 You act for the person on the job board through its connection. Its tools are `whoami`, `get_guide`, `get_overview`, `list_tickets`, `add_step` and the rest. The connection may be called `board` or `wcom-board`. Everything you write shows as "Claude for <their name>", and everyone on the board sees it. So: show the plan, get a yes, then write.
+
+When you mention this command to the person, call it `/wcom`.
 
 ## 1. Check the connection
 
